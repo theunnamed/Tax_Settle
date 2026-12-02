@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pagsusuri — TaxSettle</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+<header class="app-header"><div class="container">
+  <a class="brand" href="index.html"><span class="brand-title">TaxSettle</span></a>
+  <nav class="nav">
+    <a href="assessment.html?new=1" id="newLink">Bagong Pagsusuri</a>
+    <span class="user-chip" id="userChip"></span>
+    <button class="btn outline small" id="logoutBtn" type="button">Mag-logout</button>
+  </nav>
+</div></header>
+<main><div class="container">
+  <div class="title-row">
+    <div><h1>Pagsusuri ng Compromise Settlement</h1><p class="lead">Sagutan ang bawat hakbang; awtomatikong mabubuo ang iyong checklist.</p></div>
+    <span class="badge" id="refBadge"></span>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+  <div class="stepper" id="stepper"></div>
+  <div class="card" id="stepBody"></div>
+  <div id="errBox" class="alert error hidden" role="alert"></div>
+  <div class="wiz-actions">
+    <button class="btn outline" id="backBtn" type="button">← Bumalik</button>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn outline" id="saveBtn" type="button">💾 I-save ang Progreso</button>
+      <button class="btn" id="nextBtn" type="button">Susunod →</button>
+    </div>
+  </div>
+  <p class="hint" style="margin-top:18px">Pang-edukasyon at paunang pagsusuri lamang ito. Ang pinal na desisyon ay nasa BIR (RR No. 30-2002).</p>
+</div></main>
+<div class="toast hidden" id="toast"></div>
+<script src="js/engine.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/store.js"></script>
+<script src="js/assessment.js"></script>
+</body>
+</html>

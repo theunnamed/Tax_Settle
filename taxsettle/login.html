@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mag-login — TaxSettle</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+<div class="auth-wrap">
+  <div class="auth-box">
+    <div class="auth-brand"><a class="brand" href="index.html"><span class="brand-title">TaxSettle</span></a><p id="formTitle">Mag-login upang simulan ang iyong pagsusuri</p></div>
+    <div class="card">
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" id="tabLogin" aria-selected="true">Mag-login</button>
+        <button type="button" role="tab" id="tabRegister" aria-selected="false">Gumawa ng Account</button>
+      </div>
+
+      <div id="formAlert" class="alert error hidden" role="alert"></div>
+      <div id="infoAlert" class="alert ok hidden"></div>
+
+      <!-- LOGIN -->
+      <form id="loginForm" novalidate autocomplete="on">
+        <div class="field">
+          <label class="req" for="lEmail">Email Address</label>
+          <input type="email" id="lEmail" name="email" autocomplete="email" placeholder="pangalan@email.com" />
+          <div class="err" id="lEmailErr"></div>
+        </div>
+        <div class="field">
+          <label class="req" for="lPass">Password</label>
+          <div class="pw-wrap">
+            <input type="password" id="lPass" name="password" autocomplete="current-password" />
+            <button type="button" data-toggle="lPass">Ipakita</button>
+          </div>
+          <div class="err" id="lPassErr"></div>
+        </div>
+        <button class="btn" style="width:100%;margin-top:20px" type="submit" id="loginBtn">Mag-login</button>
+      </form>
+
+      <!-- REGISTER -->
+      <form id="registerForm" class="hidden" novalidate autocomplete="on">
+        <div class="field">
+          <label class="req" for="rName">Buong Pangalan</label>
+          <input type="text" id="rName" autocomplete="name" />
+          <div class="err" id="rNameErr"></div>
+        </div>
+        <div class="field">
+          <label class="req" for="rEmail">Email Address</label>
+          <input type="email" id="rEmail" autocomplete="email" />
+          <div class="err" id="rEmailErr"></div>
+        </div>
+        <div class="field">
+          <label class="req" for="rPass">Password</label>
+          <div class="pw-wrap">
+            <input type="password" id="rPass" autocomplete="new-password" />
+            <button type="button" data-toggle="rPass">Ipakita</button>
+          </div>
+          <div class="hint">Hindi bababa sa 8 karakter, may titik at numero.</div>
+          <div class="err" id="rPassErr"></div>
+        </div>
+        <div class="field">
+          <label class="req" for="rConfirm">Ulitin ang Password</label>
+          <input type="password" id="rConfirm" autocomplete="new-password" />
+          <div class="err" id="rConfirmErr"></div>
+        </div>
+        <label class="choice" for="rPrivacy">
+          <input type="checkbox" id="rPrivacy" />
+          <span>Sumasang-ayon ako sa Paunawa sa Data Privacy (RA No. 10173). Ang aking datos ay nakaimbak lamang sa device na ito.</span>
+        </label>
+        <div class="err" id="rPrivacyErr"></div>
+        <button class="btn" style="width:100%;margin-top:20px" type="submit" id="registerBtn">Gumawa ng Account</button>
+      </form>
+    </div>
+    <p class="hint" style="text-align:center;margin-top:16px"><a href="index.html">← Bumalik sa Home</a></p>
+  </div>
+</div>
+<script src="js/auth.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>
